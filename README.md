@@ -1,2 +1,3 @@
 # hao-backprop-test
-test project for backprop integration. Do not touch!
+
+Run the server with `node server.js`.
